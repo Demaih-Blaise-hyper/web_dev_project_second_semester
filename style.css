@@ -19,7 +19,7 @@
 }
 
 .logo{
-  color: #0000ff;
+  color: #d67609;
   font-size: 35px;
   font-family: Arial;
   padding-left: 20px;
@@ -60,3 +60,39 @@
     
 }
 
+.search{
+  position: absolute;
+  bottom: 20%;
+  left: 36%;
+  padding-bottom: 2.5%;
+}
+
+.srch{
+  padding: 10px;
+  font-size: 17px;
+  border: none;
+  border-radius: 5px;
+  width: 300px;
+}
+
+.btn{
+  padding: 10px 20px;
+  font-size: 17px;
+  background: #d67609;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover{
+  background: #ff7f50;
+  transition: 0.5s ease-in-out;
+}
+
+.copyright{
+    text-align: center;
+    padding-top: 2rem;
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+}
