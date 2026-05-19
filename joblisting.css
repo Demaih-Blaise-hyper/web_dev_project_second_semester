@@ -1,0 +1,74 @@
+.navbar{
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.5)50%);
+    height: 9vh;
+    width: 100%;
+    border: groove;
+    border-radius: 15px;
+
+}
+
+.container{
+    background-color:  rgb(172, 205, 234);
+    width: 400px;
+    height: 252px;
+    line-height: 16px;
+    border-style: groove;
+    border-radius: 15px;
+    position: absolute;
+    top: 37%;
+}
+
+.container1{
+    background-color:  rgb(172, 205, 234);
+    width: 400px;
+    height: 252px;
+    line-height: 16px;
+    border-style: groove;
+    border-radius: 15px;
+    position: absolute;
+    top: 79%;
+}
+
+.container2{
+    background-color: rgb(172, 205, 234);
+    width: 400px;
+    height: 252px;
+    line-height: 16px;
+    border-style: groove;
+    border-radius: 15px;
+    position: absolute;
+    top: 79%;
+    left: 33.5%;
+}
+
+.container3{
+    background-color: rgb(172, 205, 234);
+    width: 400px;
+    height: 252px;
+    line-height: 16px;
+    border-style: groove;
+    border-radius: 15px;
+    position: absolute;
+    top: 37%;
+    left: 33.5%;
+}
+
+.container4{
+    background-color: rgb(172, 205, 234);
+    width: 400px;
+    height: 252px;
+    line-height: 16px;
+    border-style: groove;
+    border-radius: 15px;
+    position: absolute;
+    top: 37%;
+    left: 66.5%;
+}
+
+.search{
+  position: absolute;
+  left: 40%;
+  border-style: groove;
+  border-radius: 15px;
+
+}
